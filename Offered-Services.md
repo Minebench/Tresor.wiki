@@ -12,7 +12,7 @@ _If you are a plugin developer make sure to check out [how to hook into Tresor s
 
 _For the most up to date view see [this project view](https://github.com/orgs/Minebench/projects/2/views/3)._
 
-## Planned services:
+## Planned services
 
 - Modern, async Permissions provider using CompletableFutures
 - Modern, async Chat provider using CompletableFutures
