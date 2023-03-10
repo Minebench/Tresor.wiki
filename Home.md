@@ -4,7 +4,8 @@ Tresor is a [Vault](https://dev.bukkit.org/projects/vault)-compatible abstractio
 
 It offers lots of services to let plugins more easily hook into common plugin types like economies, block protection, or authentication plugins! It brings with it all the compatibility that Vault offers plus a lot more services as well as modern re-implementations of the traditional Economy, Chat, and Permissions services.
 
-**Right now the project is still in development! If you want to help out or suggest things, please do so on the [issue tracker](https://github.com/Minebench/Tresor/issues)!**
+**Right now the project is still in development!  
+If you want to help out or suggest things, please do so on the [issue tracker](https://github.com/Minebench/Tresor/issues)!**
 
 ## Why Tresor?
 
