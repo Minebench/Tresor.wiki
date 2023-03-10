@@ -1,0 +1,28 @@
+Any plugin can implement and register a provider the same way as it was possible with Vault (TODO: instructions on wiki).
+
+For convenience implementations of providers for the following popular plugins are provided directly in Tresor:
+
+- [ ] LuckPerms (Permissions, Modern Permissions, Chat, UUID)
+- [ ] BungeePerms (Permissions, Modern Permissions, Chat, UUID)
+- [ ] GroupManager (Permissions, Modern Permissions, Chat, UUID)
+- [ ] EssentialsX (Economy, Modern Economy, Chat, UUID, Namechanges, Player Statuses, Regions)
+- [x] CraftConomy3 (Economy, Modern Economy)
+- [ ] ChestShop (Item data storage, Protection)
+- [ ] Bolt (Protection)
+- [ ] LWCX (Protection)
+- [ ] Lockette (Protection)
+- [ ] WorldGuard (Regions, Protection)
+- [ ] PlotSquared (Regions)
+- [ ] RedProtect (Regions)
+- [ ] Factions (Regions, Clans)
+- [ ] Towny (Regions, Clans)
+- [ ] PlaceholderAPI (Placeholders)
+- [ ] MineDown (Component Parsing)
+- [ ] MiniMessage (Component Parsing)
+- [ ] LogBlock (Logging, UUID)
+- [ ] CoreProtect (Logging, UUID)
+- [x] AuthMe (Authentication)
+- [x] MCAuthenticator (Authentication)
+- [x] LibreLogin, *formerly LibrePremium* (Authentication)
+- [x] OpeNLogin (Authentication)
+- [x] nLogin (Authentication)
