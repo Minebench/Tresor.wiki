@@ -18,7 +18,7 @@ _For the most up to date view see [this project view](https://github.com/orgs/Mi
 - Modern, async Chat provider using CompletableFutures
 - UUID/Username/Profile storage and lookup
 - Local Namechange storage and lookup
-- Item data storage
+- Item data storage and string representation
 - Player vaults/virtual backpacks
 - Friends
 - Parties/clans/guilds
@@ -29,6 +29,8 @@ _For the most up to date view see [this project view](https://github.com/orgs/Mi
 - Player statuses (AFK, DND, Vanished, etc)
 - Player authentication
 - Logging (player info and blocks, including querying and rollback)
+- NPC
+- Holograms
 
 _For the most up to date view see [this project view](https://github.com/orgs/Minebench/projects/2/views/2)._
 
