@@ -27,6 +27,6 @@ Basically: Tresor it to Vault what Paper is to Spigot ‒ a principles "fork".
 
 ## Why "Tresor"?
 
-"Tresor" (pronounced "tresór") means "safe" or "vault" in German with more of a focus on the safe meaning of vault, therefore carrying a certain strength in the term itself.
+"Tresor" (pronounced "tresór") means "safe" or "vault" in German with more of a focus on the safe meaning of vault, therefore carrying a certain strength in the term itself as the name of this kind of project.
 
 Also we are Germans here at [Minebench](https://l.phoenix616.dev/minebench) so a (catchy) German translation is quite fitting.
