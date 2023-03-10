@@ -4,6 +4,8 @@ Tresor is a [Vault](https://dev.bukkit.org/projects/vault)-compatible abstractio
 
 It offers lots of services to let plugins more easily hook into common plugin types like economies, block protection, or authentication plugins! It brings with it all the compatibility that Vault offers plus a lot more services as well as modern re-implementations of the traditional Economy, Chat, and Permissions services.
 
+**Right now the project is still in development! If you want to help out or suggest things, please do so on the [issue tracker](https://github.com/Minebench/Tresor/issues)!**
+
 ## Why Tresor?
 
 The original Vault API and plugin is almost a decade ago. Lots of things have changed in that time, not only did Mojang also make a big move to support the ability to change usernames which lead to the introduction of unique IDs (UUID) being the main way of referencing a player but also did the server plugin ecosystem mature and found new ways of how to run a Minecraft server.
