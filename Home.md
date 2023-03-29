@@ -18,6 +18,7 @@ During that planning time the following requirements were identified:
 - Adding [services](https://github.com/Minebench/Tresor/wiki/Offered-Services) for more plugin types
 - Improving offline player and name change support
 - Offering the ability for server admins to select which service provider a specific plugin will use
+- Easy conversion of the data from one plugin to another offering the same service provider
 - The ability to interface with plugins and their data asynchronously (e.g. to query an offline player's data from a database on a separate thread)
 - Using industry standard approaches like BigDecimal (for money transactions) and CompletableFutures for async data querying
 - Providing more and better resources for developers and server admins alike regarding how to interface with he plugin
