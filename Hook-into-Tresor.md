@@ -26,8 +26,8 @@ This utility can be used for all services, not just Tresor ones!
 
 ## Manually
 
-If you want to do the hooking manually then make sure to get the provider onEnable and then listen on the
-ServiceRegisterEvent and ServiceUnregisterEvent! (This can be used for all services!)
+If you want to do the hooking manually then make sure to get the provider in your `onEnable` and then
+ listen for the `ServiceRegisterEvent` and `ServiceUnregisterEvent`! (This can be used for all services!)
 
 ```java
 public class MyPlugin extends JavaPlugin implements Listener {
@@ -57,6 +57,45 @@ public class MyPlugin extends JavaPlugin implements Listener {
     @EventHandler
     public void onServiceUnregister(ServiceUnregisterEvent event) {
         if (event.getProvider().getProvider() instanceof ModernEconomy) {
+            updateEconomyProvider();
+        }
+    }
+}
+```
+
+## Legacy (Vault backwards-compatibility)
+
+This lets you manually hook into services even if the user only has Vault installed!
+
+It basically works the same but using the Bukkit API `ServiceManager` and not Tresor's extended one
+ by getting the provider in your `onEnable` and then listening for the `ServiceRegisterEvent`
+ and `ServiceUnregisterEvent`! (This again should be used for all services, not just Vault/Tresor ones!)
+
+```java
+public class MyPlugin extends JavaPlugin implements Listener {
+    private Economy economy = null;
+
+    private void onEnable() {
+        updateEconomyProvider();
+        // register the service events listener
+        plugin.getServer().getPluginManager().registerEvents(this, this);
+    }
+
+    private void updateEconomyProvider() {
+        // get the service provider registration for this plugin
+        economy = this.getServer().getServicesManager().load(Economy.class);
+    }
+
+    @EventHandler
+    public void onServiceRegister(ServiceRegisterEvent event) {
+        if (event.getProvider().getProvider() instanceof Economy) {
+            updateEconomyProvider();
+        }
+    }
+
+    @EventHandler
+    public void onServiceUnregister(ServiceUnregisterEvent event) {
+        if (event.getProvider().getProvider() instanceof Economy) {
             updateEconomyProvider();
         }
     }
