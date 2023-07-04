@@ -12,12 +12,12 @@ public class MyPlugin extends JavaPlugin implements Listener {
 
     public void onEnable() {
         // create the hook
-        economyHook = new ServiceHook<>(this, ModernEconomy.class);
+        this.economyHook = new ServiceHook<>(this, ModernEconomy.class);
     }
 
     public ModernEconomy getEconomy() {
         // get the provider from the hook, might return null if none exists!
-        return economyHook.getProvider();
+        return this.economyHook.getProvider();
     }
 }
 ```
@@ -35,29 +35,29 @@ public class MyPlugin extends JavaPlugin implements Listener {
     private ModernEconomy economy = null;
 
     private void onEnable() {
-        updateEconomyProvider();
+        this.updateEconomyProvider();
         // get the TresorAPI to make sure we use our extended services manager
-        tresorApi = (TresorAPI) getServer().getPlugin("Tresor");
+        this.tresorApi = (TresorAPI) getServer().getPlugin("Tresor");
         // register the service events listener
-        plugin.getServer().getPluginManager().registerEvents(this, this);
+        this.getServer().getPluginManager().registerEvents(this, this);
     }
 
     private void updateEconomyProvider() {
         // get the service provider registration for this plugin
-        economy = tresorApi.getServicesManager().load(this, ModernEconomy.class);
+        this.economy = this.tresorApi.getServicesManager().load(this, ModernEconomy.class);
     }
 
     @EventHandler
     public void onServiceRegister(ServiceRegisterEvent event) {
         if (event.getProvider().getProvider() instanceof ModernEconomy) {
-            updateEconomyProvider();
+            this.updateEconomyProvider();
         }
     }
 
     @EventHandler
     public void onServiceUnregister(ServiceUnregisterEvent event) {
         if (event.getProvider().getProvider() instanceof ModernEconomy) {
-            updateEconomyProvider();
+            this.updateEconomyProvider();
         }
     }
 }
@@ -76,27 +76,27 @@ public class MyPlugin extends JavaPlugin implements Listener {
     private Economy economy = null;
 
     private void onEnable() {
-        updateEconomyProvider();
+        this.updateEconomyProvider();
         // register the service events listener
-        plugin.getServer().getPluginManager().registerEvents(this, this);
+        this.getServer().getPluginManager().registerEvents(this, this);
     }
 
     private void updateEconomyProvider() {
         // get the service provider registration for this plugin
-        economy = this.getServer().getServicesManager().load(Economy.class);
+        this.economy = this.getServer().getServicesManager().load(Economy.class);
     }
 
     @EventHandler
     public void onServiceRegister(ServiceRegisterEvent event) {
         if (event.getProvider().getProvider() instanceof Economy) {
-            updateEconomyProvider();
+            this.updateEconomyProvider();
         }
     }
 
     @EventHandler
     public void onServiceUnregister(ServiceUnregisterEvent event) {
         if (event.getProvider().getProvider() instanceof Economy) {
-            updateEconomyProvider();
+            this.updateEconomyProvider();
         }
     }
 }
